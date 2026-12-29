@@ -1,0 +1,2 @@
+https://YOUR-PROJECT.supabase.co
+YOUR_PUBLISHABLE_KEY
